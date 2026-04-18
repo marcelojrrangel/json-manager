@@ -39,6 +39,7 @@ Crie um token pessoal com estas permissões:
 ```
 Abra: json-manager/login.html no seu navegador
 ```
+Se estiver sem o fonte, use: https://marcelojrrangel.github.io/json-manager/login.html
 
 ### 2. Fazer Login
 - Cole seu token GitHub no campo "Token do GitHub"
